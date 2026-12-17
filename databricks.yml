@@ -1,0 +1,7 @@
+bundle:
+  name: nj_absenteeism
+
+targets:
+  dev:
+    mode: development
+    default: true
