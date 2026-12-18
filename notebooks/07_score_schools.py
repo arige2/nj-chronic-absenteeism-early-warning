@@ -5,7 +5,7 @@
 
 # COMMAND ----------
 
-# MAGIC %pip install "mlflow>=3.1" "xgboost>=2.1" "shap>=0.46"
+# MAGIC %pip install mlflow==3.18.2 xgboost==3.4.1 shap==0.54.1
 
 # COMMAND ----------
 
