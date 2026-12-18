@@ -1,5 +1,3 @@
-np.round(prob
-
 # Databricks notebook source
 # MAGIC %md
 # MAGIC # 07 Score: risk of high chronic absenteeism in 2025-26 for every NJ school
